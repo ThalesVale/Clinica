@@ -19,3 +19,4 @@ Projeto backend desenvolvido com Node.js, Prisma ORM e MySQL/MariaDB.
 - Prisma ORM
 - MySQL / MariaDB
 "# ClinicaMedica-FelipeSalvador" 
+"# Clinica" 
